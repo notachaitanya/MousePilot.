@@ -4,7 +4,6 @@ A Python-based, context-aware mouse automation tool that turns additional mouse 
 
 MousePilot is designed to make everyday computer interactions faster by allowing a single mouse to perform different actions depending on the active application.
 
-**Repository:** [github.com/notachaitanya/MousePilot](https://github.com/notachaitanya/MousePilot)
 
 ## Hardware
 
